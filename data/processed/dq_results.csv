@@ -1,0 +1,7 @@
+check_name,failures
+Policies with exposure > 1 year (capped),1224
+Policies with 5+ claims in a year (capped at 4),9
+Duplicate policy IDs,0
+"Claim amounts with no matching policy (orphans, excluded)",195
+Policies with claims but no claim amount recorded,9116
+Non-positive claim amounts,0
